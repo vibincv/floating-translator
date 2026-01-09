@@ -1,8 +1,8 @@
-\# 🌐 Floating Translator
+# 🌐 Floating Translator
 
 
 
-A lightweight \*\*Windows desktop translator\*\* with a \*\*floating Translate button\*\*, powered by \*\*Google Translate Web automation\*\*.
+A lightweight **Windows desktop translator** with a **floating Translate button**, powered by **Google Translate Web automation**.
 
 
 
@@ -14,23 +14,23 @@ Select text in any application → copy → click Translate → done.
 
 
 
-\## ✨ Features
+## ✨ Features
 
 
 
-\- 🟢 Floating, draggable \*\*Translate\*\* button
+- 🟢 Floating, draggable \*\*Translate\*\* button
 
-\- 📋 Clipboard-based (works everywhere)
+- 📋 Clipboard-based (works everywhere)
 
-\- 🌍 Uses Google Translate Web (high accuracy)
+- 🌍 Uses Google Translate Web (high accuracy)
 
-\- 🔐 No API keys
+- 🔐 No API keys
 
-\- 🧠 No local data storage
+- 🧠 No local data storage
 
-\- 🧩 Self-bootstrapping (auto-installs dependencies)
+- 🧩 Self-bootstrapping (auto-installs dependencies)
 
-\- 🛑 Safe exit (right-click menu + emergency hotkey)
+- 🛑 Safe exit (right-click menu + emergency hotkey)
 
 
 
@@ -38,41 +38,23 @@ Select text in any application → copy → click Translate → done.
 
 
 
-\## 🖥 Supported Apps
+## 🖥 Supported Apps
 
 
 
 Works with any app that supports text selection \& copy:
 
-\- Slack
+- Slack
 
-\- Notion
+- Notion
 
-\- Notepad
+- Notepad
 
-\- Browsers
+- Browsers
 
-\- VS Code
+- VS Code
 
-\- Terminals
-
-
-
----
-
-
-
-\## 🚀 How It Works
-
-
-
-1\. Select text in any app
-
-2\. Press \*\*Ctrl + C\*\*
-
-3\. Click the floating \*\*Translate\*\* button
-
-4\. Translation appears instantly
+- Terminals
 
 
 
@@ -80,17 +62,17 @@ Works with any app that supports text selection \& copy:
 
 
 
-\## 📦 Installation
+## 🚀 How It Works
 
 
 
-\### 🔹 Prerequisites
+1. Select text in any app
 
-\- Windows 10 / 11
+2. Press **Ctrl + C**
 
-\- Python \*\*3.11+\*\*
+3. Click the floating **Translate** button
 
-\- Internet connection
+4. Translation appears instantly
 
 
 
@@ -98,23 +80,38 @@ Works with any app that supports text selection \& copy:
 
 
 
-\### 🔹 Run (Recommended)
+## 📦 Installation
 
 
 
-1\. Clone the repo:
+### 🔹 Prerequisites
 
-&nbsp;  ```bash
+- Windows 10 / 11
 
-&nbsp;  git clone https://github.com/<your-username>/floating-translator.git
+- Python **3.11+**
 
-&nbsp;  cd floating-translator
+- Internet connection
 
 
 
-Double click -> LocalTranslator.py
+---
+
+
+
+### 🔹 Run (Recommended)
+
+
+
+1. Clone the repo:
+
+ ```bash
+
+git clone https://github.com/vibincv/floating-translator.git
+
+cd floating-translator
+
+Python .\LocalTranslator.py 
 
 Or
 
-Run ```Python .\\LocalTranslator.py```
-
+Double click -> LocalTranslator.py
