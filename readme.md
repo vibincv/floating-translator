@@ -18,7 +18,7 @@ Select text in any application → copy → click Translate → done.
 
 
 
-- 🟢 Floating, draggable \*\*Translate\*\* button
+- 🟢 Floating, draggable **Translate** button
 
 - 📋 Clipboard-based (works everywhere)
 
